@@ -9,7 +9,7 @@ AJAX powered grids with CRUD
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Create AJAX-powered grids bound to Django models with sorting, filtering and inline editing,
-supporting both single ModelForm and ModelForm with related inline formsets:
+supporting both single ``ModelForm`` and ``ModelForm`` with related inline formsets:
 
 .. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_edit_inline.png
    :width: 740px
@@ -17,13 +17,24 @@ supporting both single ModelForm and ModelForm with related inline formsets:
 AJAX inline editing with foreign key editing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Foreign key widget dialog powered by AJAX grid allows to select foreign keys ModelForm fields
+Foreign key widget dialog powered by AJAX grid allows to select foreign keys ``ModelForm`` fields
 from the paginated list. Widget dialog allows to order / search / filter specified Django model
 fields.
+
 Also it is possibble to create new related objects / update existing objects directly from widget
 dialog, enabling nested AJAX ModelForm editing of related objects with unlimited nesting depth.
-The widget works both with classical non-AJAX requests and also with AJAX ModelForms, which are
-supported by django-jinja-knockout embedded in pages or into Bootstrap dialogs:
+
+The widget works both with classical non-AJAX ``ModelForm`` and with AJAX ``ModelForm``, which are
+embedded in pages or into BootstrapDialogs:
 
 .. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_change_or_create_foreign_key_for_inline_form.png
    :width: 740px
+
+Inline formsets empty_form XSS-safe adding / removing
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Knockout.js is used to add / remove inline formset ``empty_form`` safely, not executing custom fields
+embedded Javascript code abruptly:
+
+.. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_delete_inline_form.png
+   :width: 740px
+

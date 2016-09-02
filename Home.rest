@@ -55,3 +55,21 @@ embedded Javascript code abruptly:
 .. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_delete_inline_form.png
    :width: 740px
 
+Custom actions and custom formatting
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Besides standard CRUD actions which may be enabled or disabled selectively, custom actions for the whole
+grid or selected grid columns may be implemented both at client-side (Javascript) and server-side (Python).
+
+Both grid layout and grid rows display can be customized via methods overloading (Javascript, Python).
+
+Here is the example of grid used as AJAX form where ``ModelForm`` column 'endorsed' is rendered as
+input checkbox and a custom grid action issued via pressing of custom 'Change endorsement' button.
+
+After execution of the action, not only target grid rows are highligted, but also description dialog
+could be optioanlly rendered with the list of modified objects. The same list can be generated for
+client-side actions, including client-side forms which do not generate extra HTTP requests.
+
+.. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_render_description.png
+   :width: 740px
+

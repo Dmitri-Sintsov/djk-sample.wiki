@@ -67,7 +67,7 @@ Here is the example of grid used as AJAX form where ``ModelForm`` column 'endors
 input checkbox and a custom grid action issued via pressing of custom 'Change endorsement' button.
 
 After execution of the action, not only target grid rows are highligted, but also description dialog
-could be optioanlly rendered with the list of modified objects. The same list can be generated for
+could be optionally rendered with the list of modified objects. The same list can be generated for
 client-side actions, including client-side forms which do not generate extra HTTP requests.
 
 .. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_render_description.png

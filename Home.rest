@@ -14,6 +14,23 @@ supporting both single ``ModelForm`` and ``ModelForm`` with related inline forms
 .. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_edit_inline.png
    :width: 740px
 
+Grid filters
+~~~~~~~~~~~~
+
+Grid may have ``ModelForm`` field filters of various types, which can be detected automatically,
+or setup manually. Next types of fields are automatically mapped to their built-in filters:
+
+* ``ForeignKey``
+* ``BooleanField``
+* ``DateField``
+* ``DateTimeField``
+* ``DecimalField``
+* ``ModelForm`` fields which have ``choices`` attribute are mapped to dropdowns with lists of choices
+
+Here is the screenshot of foreign key filter dialog:
+
+.. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_foreign_key_filter.png
+
 AJAX inline editing with foreign key editing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 

@@ -8,5 +8,6 @@ as quick showcase of it's key features:
 Easily create AJAX-powered grids bound to Django models with sorting, filtering
 and inline editing (supporting both single form and form with related inline formsets):
 
-.. image:: djk_edit_inline.png
+.. image:: https://raw.githubusercontent.com/wiki/Dmitri-Sintsov/djk-sample/djk_edit_inline.png
    :width: 740px
+

@@ -38,7 +38,7 @@ Foreign key widget dialog powered by AJAX grid allows to select foreign keys ``M
 from the paginated list. Widget dialog allows to order / search / filter specified Django model
 fields.
 
-Also it is possibble to create new related objects / update existing objects directly from widget
+Also it is possible to create new related objects / update existing objects directly from widget
 dialog, enabling nested AJAX ModelForm editing of related objects with unlimited nesting depth.
 
 The widget works both with classical non-AJAX ``ModelForm`` and with AJAX ``ModelForm``, which are
